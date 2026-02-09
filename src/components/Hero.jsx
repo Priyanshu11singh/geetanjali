@@ -31,7 +31,7 @@ export default function Hero() {
           {/* CTA */}
           <div className="mt-10 flex flex-wrap gap-5">
             <a
-              href="https://wa.me/91XXXXXXXXXX"
+              href="https://wa.me/91917073735257"
               className="group relative bg-yellow-500 text-white px-9 py-4 rounded-2xl font-bold shadow-xl hover:shadow-yellow-300/50 transition-all hover:-translate-y-1"
             >
               Book on WhatsApp
@@ -39,7 +39,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="tel:+91XXXXXXXXXX"
+              href="tel:+91917073735257"
               className="px-9 py-4 rounded-2xl font-bold border-2 border-yellow-500 text-yellow-700 hover:bg-yellow-50 transition"
             >
               Call Now
@@ -49,7 +49,7 @@ export default function Hero() {
           {/* TRUST GRID */}
           <div className="mt-14 grid grid-cols-2 gap-4">
             {[
-              "Near Station",
+              "Near Sawariya Ji",
               "Hygienic Rooms",
               "24×7 Support",
               "Best Price Guarantee",
@@ -79,17 +79,7 @@ export default function Hero() {
               alt="Hotel Geetanjali Room"
               className="relative w-full h-480px rounded-[2.5rem] object-cover shadow-2xl transition-transform duration-700 hover:scale-[1.03]"
             />
-
-            {/* PRICE BADGE */}
-            <div className="absolute bottom-6 right-6 bg-white/90 backdrop-blur-lg px-6 py-4 rounded-2xl shadow-xl border border-white/40">
-              <p className="text-[10px] uppercase tracking-widest text-gray-400 font-bold">
-                Starting from
-              </p>
-              <div className="flex items-end gap-1">
-                <span className="text-3xl font-black text-yellow-600">₹999</span>
-                <span className="text-gray-500 text-sm mb-1">/ night</span>
-              </div>
-            </div>
+            
           </div>
         </div>
 

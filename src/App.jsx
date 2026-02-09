@@ -8,6 +8,7 @@ import Gallary from "./components/Gallary";
 import Footer from "./components/Footer";
 import Menu from "./components/Menu";
 import Contact from "./components/Contact";
+import Reviews from "./components/Reviews";
 
 
 function App() {
@@ -26,6 +27,7 @@ function App() {
               <Restaurant />
               <Gallary />
               <Contact />
+              <Reviews />
             </>
           }
         />

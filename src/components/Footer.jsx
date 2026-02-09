@@ -48,6 +48,12 @@ export default function Footer() {
           >
             +91 70737 35257
           </a>
+          <a
+            href="tel:+919636838042"
+            className="block mt-2 text-sm text-gray-600 hover:text-yellow-600 transition"
+          >
+            +919636838042
+          </a>
 
           <a
             href="tel:+919602406072"

@@ -13,7 +13,7 @@ export default function Contact(){
         </p>
 
         <p className="font-semibold mb-6">
-          📞 +917073735257,9602406072
+          📞 +917073735257,+919636838042, +919602406072
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center gap-4">

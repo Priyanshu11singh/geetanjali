@@ -60,9 +60,10 @@ export default function Nav() {
           </Link>
 
           {/* Contact */}
-          <a href="#contact" className="hover:text-yellow-600 transition">
+          <Link
+          to="/contact" className="hover:text-yellow-600 transition">
             Contact
-          </a>
+          </Link>
         </nav>
 
         {/* Actions */}
